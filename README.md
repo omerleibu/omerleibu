@@ -6,7 +6,7 @@
 ### 🧠 A little about me
 
 I build the systems that quietly keep things running — the kind users never see, but always rely on.
-Currently engineering high-scale, cloud-native backends @ **ZoomInfo**, where I get to play with distributed systems, event-driven pipelines, and a whole lot of microservices.
+I'm a software engineer @ **Pixellot**. I enjoy working with distributed systems, event-driven pipelines, and a whole lot of microservices.
 
 I care about **clean architecture**, **observability**, and writing code that's still readable at 2 AM during an incident. 🔥
 
